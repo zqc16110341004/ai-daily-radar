@@ -2,7 +2,7 @@
   "headline": "AI 日报 · 今日速览（自动聚合，未做中文解读）",
   "news": [
     {
-      "source": "Hacker News 热帖 · 979分 / 223评",
+      "source": "Hacker News 热帖 · 989分 / 231评",
       "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "paras": [
@@ -12,7 +12,7 @@
       "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
     },
     {
-      "source": "Hacker News 热帖 · 847分 / 550评",
+      "source": "Hacker News 热帖 · 869分 / 559评",
       "title": "Anthropic and OpenAI should release their secret internal models",
       "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "paras": [
@@ -22,17 +22,7 @@
       "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
     },
     {
-      "source": "Hacker News 热帖 · 811分 / 438评",
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "url": "https://cirg.org/statements/1/",
-      "paras": [
-        "（当前为无大模型连接的降级模式，以下为原始标题，未做中文翻译与解读，请补充。）",
-        "Initial Assessment of Anthropic's Findings on Lattice Cryptography"
-      ],
-      "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
-    },
-    {
-      "source": "Hacker News 热帖 · 774分 / 441评",
+      "source": "Hacker News 热帖 · 777分 / 443评",
       "title": "Cryptopocalypse",
       "url": "https://www.argmin.net/p/cryptopocalypse",
       "paras": [
@@ -42,7 +32,27 @@
       "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
     },
     {
-      "source": "Hacker News 热帖 · 611分 / 503评",
+      "source": "Hacker News 热帖 · 754分 / 170评",
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "paras": [
+        "（当前为无大模型连接的降级模式，以下为原始标题，未做中文翻译与解读，请补充。）",
+        "Qwen4-35B-A3B"
+      ],
+      "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
+    },
+    {
+      "source": "Hacker News 热帖 · 633分 / 304评",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "paras": [
+        "（当前为无大模型连接的降级模式，以下为原始标题，未做中文翻译与解读，请补充。）",
+        "I quit big tech to build with AI"
+      ],
+      "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
+    },
+    {
+      "source": "Hacker News 热帖 · 620分 / 513评",
       "title": "The end of freelance web development",
       "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
       "paras": [
@@ -52,17 +62,7 @@
       "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
     },
     {
-      "source": "Hacker News 热帖 · 563分 / 193评",
-      "title": "Hetzner Inference API",
-      "url": "https://www.hetzner.com/ai/inference-api/",
-      "paras": [
-        "（当前为无大模型连接的降级模式，以下为原始标题，未做中文翻译与解读，请补充。）",
-        "Hetzner Inference API"
-      ],
-      "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
-    },
-    {
-      "source": "Hacker News 热帖 · 526分 / 401评",
+      "source": "Hacker News 热帖 · 542分 / 433评",
       "title": "A fictional, and simplified, account of an AI-enabled attack",
       "url": "https://ai-killchain.airwars.org",
       "paras": [
@@ -72,35 +72,22 @@
       "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
     },
     {
-      "source": "Hacker News 热帖 · 507分 / 373评",
-      "title": "Anthropic suspended us in the busiest week of the year",
-      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+      "source": "Hacker News 热帖 · 514分 / 174评",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "paras": [
         "（当前为无大模型连接的降级模式，以下为原始标题，未做中文翻译与解读，请补充。）",
-        "Anthropic suspended us in the busiest week of the year"
+        "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model"
       ],
       "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
     }
   ],
   "repos": [
     {
-      "name": "affaan-m/ECC",
-      "url": "https://github.com/affaan-m/ECC",
-      "category": "GitHub 热门项目",
-      "stars": "315875",
-      "growth": "—",
-      "lang": "JavaScript",
-      "license": "MIT",
-      "notes": {
-        "这是": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-        "今天看": "本期自动聚合入选，待人工补充中文解读。"
-      }
-    },
-    {
       "name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "category": "GitHub 热门项目",
-      "stars": "268074",
+      "stars": "268216",
       "growth": "—",
       "lang": "Python",
       "license": "MIT",
@@ -113,7 +100,7 @@
       "name": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "category": "GitHub 热门项目",
-      "stars": "216198",
+      "stars": "216646",
       "growth": "—",
       "lang": "TypeScript",
       "license": "AGPL-3.0",
@@ -126,12 +113,25 @@
       "name": "tensorflow/tensorflow",
       "url": "https://github.com/tensorflow/tensorflow",
       "category": "GitHub 热门项目",
-      "stars": "201657",
+      "stars": "201685",
       "growth": "—",
       "lang": "C++",
       "license": "Apache-2.0",
       "notes": {
         "这是": "An Open Source Machine Learning Framework for Everyone",
+        "今天看": "本期自动聚合入选，待人工补充中文解读。"
+      }
+    },
+    {
+      "name": "ollama/ollama",
+      "url": "https://github.com/ollama/ollama",
+      "category": "GitHub 热门项目",
+      "stars": "189078",
+      "growth": "—",
+      "lang": "Go",
+      "license": "MIT",
+      "notes": {
+        "这是": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
         "今天看": "本期自动聚合入选，待人工补充中文解读。"
       }
     }
@@ -140,5 +140,5 @@
   "pending": {},
   "date": "2026-12-04",
   "range": "2026-12-01 → 2026-12-04",
-  "updated": "12-04 06:25"
+  "updated": "12-04 19:45"
 }
