@@ -2,7 +2,17 @@
   "headline": "AI 日报 · 今日速览（自动聚合，未做中文解读）",
   "news": [
     {
-      "source": "Hacker News 热帖 · 1741分 / 277评",
+      "source": "Hacker News 热帖 · 2199分 / 1094评",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "paras": [
+        "（当前为无大模型连接的降级模式，以下为原始标题，未做中文翻译与解读，请补充。）",
+        "Researcher releases iOS zero-day after no response from Apple"
+      ],
+      "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
+    },
+    {
+      "source": "Hacker News 热帖 · 1767分 / 279评",
       "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
       "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
       "paras": [
@@ -12,7 +22,7 @@
       "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
     },
     {
-      "source": "Hacker News 热帖 · 1610分 / 1379评",
+      "source": "Hacker News 热帖 · 1677分 / 1453评",
       "title": "Skydive",
       "url": "https://openai.com/index/meet-skydive/",
       "paras": [
@@ -22,7 +32,7 @@
       "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
     },
     {
-      "source": "Hacker News 热帖 · 828分 / 391评",
+      "source": "Hacker News 热帖 · 920分 / 439评",
       "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
       "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
       "paras": [
@@ -32,37 +42,27 @@
       "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
     },
     {
-      "source": "Hacker News 热帖 · 701分 / 263评",
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "Hacker News 热帖 · 878分 / 313评",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
       "paras": [
         "（当前为无大模型连接的降级模式，以下为原始标题，未做中文翻译与解读，请补充。）",
-        "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors"
+        "OpenPilot 1.0"
       ],
       "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
     },
     {
-      "source": "Hacker News 热帖 · 634分 / 598评",
-      "title": "The abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "source": "Hacker News 热帖 · 812分 / 274评",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
       "paras": [
         "（当前为无大模型连接的降级模式，以下为原始标题，未做中文翻译与解读，请补充。）",
-        "The abc conjecture [pdf]"
+        "We call upon Congress to protect open source and open-weight A.I."
       ],
       "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
     },
     {
-      "source": "Hacker News 热帖 · 612分 / 167评",
-      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
-      "url": "https://vurt.org/articles/leaving-canonical/",
-      "paras": [
-        "（当前为无大模型连接的降级模式，以下为原始标题，未做中文翻译与解读，请补充。）",
-        "I’m leaving Canonical and planning to support open source software in Namibia"
-      ],
-      "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
-    },
-    {
-      "source": "Hacker News 热帖 · 605分 / 301评",
+      "source": "Hacker News 热帖 · 626分 / 320评",
       "title": "Gemini Agent",
       "url": "https://gemini.google/overview/agent/",
       "paras": [
@@ -72,12 +72,12 @@
       "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
     },
     {
-      "source": "Hacker News 热帖 · 580分 / 810评",
-      "title": "Young viewers are losing interest in AI-made content",
-      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "source": "Hacker News 热帖 · 620分 / 168评",
+      "title": "I’m leaving Canonical and planning to support open source software in Namibia",
+      "url": "https://vurt.org/articles/leaving-canonical/",
       "paras": [
         "（当前为无大模型连接的降级模式，以下为原始标题，未做中文翻译与解读，请补充。）",
-        "Young viewers are losing interest in AI-made content"
+        "I’m leaving Canonical and planning to support open source software in Namibia"
       ],
       "why": "（自动聚合，未从 AI 产品经理视角解读，请补充。）"
     }
@@ -87,7 +87,7 @@
       "name": "affaan-m/ECC",
       "url": "https://github.com/affaan-m/ECC",
       "category": "GitHub 热门项目",
-      "stars": "323304",
+      "stars": "323697",
       "growth": "—",
       "lang": "JavaScript",
       "license": "MIT",
@@ -100,7 +100,7 @@
       "name": "NousResearch/hermes-agent",
       "url": "https://github.com/NousResearch/hermes-agent",
       "category": "GitHub 热门项目",
-      "stars": "272808",
+      "stars": "273328",
       "growth": "—",
       "lang": "Python",
       "license": "NOASSERTION",
@@ -113,7 +113,7 @@
       "name": "firecrawl/firecrawl",
       "url": "https://github.com/firecrawl/firecrawl",
       "category": "GitHub 热门项目",
-      "stars": "220657",
+      "stars": "220904",
       "growth": "—",
       "lang": "TypeScript",
       "license": "AGPL-3.0",
@@ -126,7 +126,7 @@
       "name": "DietrichGebert/ponytail",
       "url": "https://github.com/DietrichGebert/ponytail",
       "category": "GitHub 热门项目",
-      "stars": "213737",
+      "stars": "214291",
       "growth": "—",
       "lang": "JavaScript",
       "license": "MIT",
@@ -140,5 +140,5 @@
   "pending": {},
   "date": "2026-12-16",
   "range": "2026-12-13 → 2026-12-16",
-  "updated": "12-16 01:10"
+  "updated": "12-16 18:23"
 }
